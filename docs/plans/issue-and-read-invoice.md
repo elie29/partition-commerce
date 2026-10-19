@@ -188,7 +188,7 @@ Deliver the feature "the accountant issues the invoice of a confirmed order, and
 - Verification: `apm install`, then read `.claude/rules/backend-api-contract.md`
 - Expected: the deployed copy carries "A JSON value of the wrong type is refused, never coerced (`com.commerce.JsonConfiguration`)"
 - Decisions that bind it: the TL's acceptance, 2026-10-19
-- Written 2026-10-19, uncommitted: the line added to `.apm/instructions/backend-api-contract.instructions.md` (`applyTo` already holds `src/main/java/**`, where `JsonConfiguration` binds the whole application; no near-duplicate). `apm install` run by the TL, 2026-10-19
+- Written 2026-10-19 · b931553: the line added to `.apm/instructions/backend-api-contract.instructions.md` (`applyTo` already holds `src/main/java/**`, where `JsonConfiguration` binds the whole application; no near-duplicate). `apm install` run by the TL, 2026-10-19
 - Result: `.claude/rules/backend-api-contract.md` carries "A JSON value of the wrong type is refused, never coerced (`com.commerce.JsonConfiguration`) (TL, 2026-10-19)", scope `docs/contracts/**`, `target/generated-sources/openapi/**`, `src/main/java/**` (read 2026-10-19) — as expected
 - [x] 2026-10-19
 
