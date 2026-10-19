@@ -2,9 +2,9 @@
 
 > **Source:** `docs/sources/billing.md`
 >
-> **Source version:** 1.0.1
+> **Source version:** 1.1
 >
-> **Provenance:** 2026-10-19 · 1d65f1578289a2506b8eb80cee746f8249256a51
+> **Provenance:** 2026-10-19 · ba3aa54f7841162cf5c8690b1d5fd30c119504f3
 >
 > **Scope:** REQ-1 to REQ-3 of the whole source; REQ-4, REQ-5 and DEC-1 went to `payment` (fission, 2026-10-19)
 >
@@ -107,6 +107,7 @@ AR-1, AR-2 of `../area.md`, with its language.
 ## Open questions
 
 - An invoice whose payment is cancelled is `ISSUED` again and is not cancelled by the accountant: REQ-3 holds (PO, 2026-10-19). Yet BR-4 cancels any invoice whose status is `ISSUED`. How does `invoice` tell an invoice whose payment was cancelled from one never paid? Settled with REQ-5 (2026-10-19). Owner: PO, architect.
+- After a refund of all or part of a paid invoice (REQ-6, `refund`), what is the invoice's status, and does a fully refunded invoice still count for BR-1? (1.1, 2026-10-19). Owner: PO.
 - A currency a later JDK drops (BR-9, "updated with the JDK"): an invoice issued in it no longer passes BR-9, yet is read as issued (BR-3, BR-15). How is it read once the JDK is upgraded? (2026-10-19). Owner: architect.
 
 ### Attack — 2026-10-19 — feature "the accountant issues the invoice of a confirmed order, and anyone can read it back"
