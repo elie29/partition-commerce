@@ -965,6 +965,15 @@ deployments:
   content_hash: sha256:deb906fe914b7f95d77bab58e36f2d36489a7fdf4b046835801529f65141bcbb
 - kind: project-relative
   target: copilot
+  value: .github/instructions/backend-architecture-invoice.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:e2d3767480d1c50d16677cdc17a70ef5ed33ef599618e11eaba880af5eeda5ac
+- kind: project-relative
+  target: copilot
   value: .github/instructions/backend-architecture.instructions.md
   runtime: null
   scope: project
@@ -998,7 +1007,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:3c460a8e32bf5740f8d422ddedba825f03ef09a1292a6decd68294fb26c655c6
+  content_hash: sha256:d1eb20a9606b791f38dfbdab9df0c46305053ebc2830f9eb593ea6df5abffd68
 - kind: project-relative
   target: copilot
   value: .github/instructions/partition.instructions.md
@@ -1010,13 +1019,15 @@ deployments:
   content_hash: sha256:7af8c718c940d971569c594080357c9388ae9db6db59ca56f9507253801fdb58
 local_deployed_files:
 - .github/instructions/backend-api-contract.instructions.md
+- .github/instructions/backend-architecture-invoice.instructions.md
 - .github/instructions/backend-architecture.instructions.md
 - .github/instructions/backend-database.instructions.md
 - .github/instructions/backend-security.instructions.md
 - .github/instructions/backend-testing.instructions.md
 local_deployed_file_hashes:
   .github/instructions/backend-api-contract.instructions.md: sha256:deb906fe914b7f95d77bab58e36f2d36489a7fdf4b046835801529f65141bcbb
+  .github/instructions/backend-architecture-invoice.instructions.md: sha256:e2d3767480d1c50d16677cdc17a70ef5ed33ef599618e11eaba880af5eeda5ac
   .github/instructions/backend-architecture.instructions.md: sha256:ed049b361fd0e0f6c26e396aeb7cdf0c2207a0c4b49fa35b9b216729826dd0c5
   .github/instructions/backend-database.instructions.md: sha256:29b4a1bb74eec0ece7753e4d77e35114800e853a61351e173ac9de17d0ec25ff
   .github/instructions/backend-security.instructions.md: sha256:3427c5f20a626dd8476dbcdb43584b7ab3b6e260675a3ecd279d08eb0117665b
-  .github/instructions/backend-testing.instructions.md: sha256:3c460a8e32bf5740f8d422ddedba825f03ef09a1292a6decd68294fb26c655c6
+  .github/instructions/backend-testing.instructions.md: sha256:d1eb20a9606b791f38dfbdab9df0c46305053ebc2830f9eb593ea6df5abffd68

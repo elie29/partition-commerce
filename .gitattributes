@@ -74,6 +74,7 @@
 /.agents/skills/partition-spec/references/invariants.md linguist-generated
 /.github/agents/spec-auditor.agent.md linguist-generated
 /.github/instructions/backend-api-contract.instructions.md linguist-generated
+/.github/instructions/backend-architecture-invoice.instructions.md linguist-generated
 /.github/instructions/backend-architecture.instructions.md linguist-generated
 /.github/instructions/backend-database.instructions.md linguist-generated
 /.github/instructions/backend-security.instructions.md linguist-generated
