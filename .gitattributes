@@ -73,6 +73,11 @@
 /.agents/skills/partition-spec/references/glossary.md linguist-generated
 /.agents/skills/partition-spec/references/invariants.md linguist-generated
 /.github/agents/spec-auditor.agent.md linguist-generated
+/.github/instructions/backend-api-contract.instructions.md linguist-generated
+/.github/instructions/backend-architecture.instructions.md linguist-generated
+/.github/instructions/backend-database.instructions.md linguist-generated
+/.github/instructions/backend-security.instructions.md linguist-generated
+/.github/instructions/backend-testing.instructions.md linguist-generated
 /.github/instructions/partition.instructions.md linguist-generated
 # END apm generated files: /
 /mvnw text eol=lf
