@@ -1,5 +1,10 @@
 # BEGIN apm generated files: /
 /.claude/agents/spec-auditor.md linguist-generated
+/.claude/rules/backend-api-contract.md linguist-generated
+/.claude/rules/backend-architecture.md linguist-generated
+/.claude/rules/backend-database.md linguist-generated
+/.claude/rules/backend-security.md linguist-generated
+/.claude/rules/backend-testing.md linguist-generated
 /.claude/rules/partition.md linguist-generated
 /.claude/skills/partition-attack/LICENSE linguist-generated
 /.claude/skills/partition-attack/SKILL.md linguist-generated
