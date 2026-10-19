@@ -1025,7 +1025,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d1eb20a9606b791f38dfbdab9df0c46305053ebc2830f9eb593ea6df5abffd68
+  content_hash: sha256:c1aaf02a22ef6808d73617ac80d5fdf182d9e19c607ebd537891fc638c99501b
 - kind: project-relative
   target: copilot
   value: .github/instructions/partition.instructions.md
@@ -1052,4 +1052,4 @@ local_deployed_file_hashes:
   .github/instructions/backend-database.instructions.md: sha256:c20fd468697fa71955851ee4acf2766036a2d417fa512d41486d67efb5190da5
   .github/instructions/backend-security-invoice.instructions.md: sha256:9a6a745daad7525132fa9e6d3ec83ccfb499c255b00f45874340c347a2d65133
   .github/instructions/backend-security.instructions.md: sha256:3427c5f20a626dd8476dbcdb43584b7ab3b6e260675a3ecd279d08eb0117665b
-  .github/instructions/backend-testing.instructions.md: sha256:d1eb20a9606b791f38dfbdab9df0c46305053ebc2830f9eb593ea6df5abffd68
+  .github/instructions/backend-testing.instructions.md: sha256:c1aaf02a22ef6808d73617ac80d5fdf182d9e19c607ebd537891fc638c99501b
