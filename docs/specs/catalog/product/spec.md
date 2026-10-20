@@ -6,7 +6,7 @@
 >
 > **Provenance:** 2026-10-19 · f1f617194b517ff4c8fda90880e05f2e563f79ea
 >
-> **Scope:** tag:Product; tag:PriceList
+> **Scope:** tag:Product; tag:PriceList; tag:Discount
 >
 > **Decomposition:** see `../bounded-contexts.md`
 
