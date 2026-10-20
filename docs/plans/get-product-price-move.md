@@ -25,7 +25,7 @@ Carry out the move of `getProductPrice` from `product` to `price-list`, validate
 - Verification: `grep -n "getProductPrice" docs/specs/catalog/*/spec.md | grep "\[GET"; grep -n "^| getProductPrice" docs/specs/catalog/bounded-contexts.md; grep -n "Source version" docs/specs/catalog/*/spec.md`
 - Expected: one `Source parts owned` row for `getProductPrice`, in `price-list/spec.md`; its `Coverage` row reads `PriceList | price-list`; the three specs read `1.1.0`
 - Decisions that bind it: 2026-10-20 · the move, option 1 (Claire Martin, architect)
-- Done 2026-10-20 · uncommitted. Output: `price-list/spec.md:43:| getProductPrice | [GET /price-lists/{priceListId}/product-prices/{productId}]…`; `84:| getProductPrice | PriceList | price-list |`; `Source version: 1.1.0` in `product`, `price-list`, `discount`. As expected. Option 2 of 2026-10-19 left `Alternatives rejected` for `History` (overturned); the R4 sentence of `price-list` on `getProductPrice` of `product` dropped; the gap of the move marks the derived records done
+- Done 2026-10-20 · 94b536f. Output: `price-list/spec.md:43:| getProductPrice | [GET /price-lists/{priceListId}/product-prices/{productId}]…`; `84:| getProductPrice | PriceList | price-list |`; `Source version: 1.1.0` in `product`, `price-list`, `discount`. As expected. Option 2 of 2026-10-19 left `Alternatives rejected` for `History` (overturned); the R4 sentence of `price-list` on `getProductPrice` of `product` dropped; the gap of the move marks the derived records done
 
 ## Task 2 — The hand-written sections follow the move (by a person)
 
@@ -38,7 +38,7 @@ Carry out the move of `getProductPrice` from `product` to `price-list`, validate
   - `price-list/spec.md`: BR-9 and BR-10 of `product` arrive; the product check goes ([architect], 2026-10-20); `priceListId` is in the path (AR-3: 404); their numbers must not collide with its BR-9, BR-10; BR-1 ("by the day as `product`'s BR-9 reads it"); `Business objective`, `Scope` (`Out of scope`: "`getProductPrice`, `product`"); `Contracts with neighbours`, the `Callers` line (1.0.0, three operations) and the `product` line (`PriceListPrices`); `Applicable area rules and invariants`: INV-DATA-001, AR-1 ("three operations"), AR-3 (the path of `getProductPrice`, the `at` query)
   - `discount/spec.md`: `Out of scope` ("the reading of a product's price (`product`)")
   - `area.md`: Price, Day and Applies are words `price-list` alone uses after the move (`discount` defines none of them, `product` loses them with BR-9): each comes down to `price-list`'s `Language` and leaves the area file, or stays, the owner's call
-- Done 2026-10-20 · uncommitted, the wording drafted by the assistant and approved as drafted by the architect. Output: `product/spec.md:87:| AR-3 of ../area.md | productId in the path of getProduct (TL, 2026-10-19; getProductPrice gone: architect, 2026-10-20) |`; `price-list/spec.md` lines 22 (scope), 46 (`Source parts owned`), 66 (BR-14), 67 (BR-15), 90 (`Callers`, 1.1.0), 96 (INV-DATA-001), 99 (AR-3); no `PriceListPrices`. Not quite as expected: `product/spec.md` still names `getProductPrice` once, in the approved attribution of its AR-3 line ("`getProductPrice` gone"), a trace, no rule nor contract on it. `product` loses its INV-DATA-001 line (architect); `Amount` of `area.md` kept as written, "a price" an ordinary word there (architect)
+- Done 2026-10-20 · 94b536f, the wording drafted by the assistant and approved as drafted by the architect. Output: `product/spec.md:87:| AR-3 of ../area.md | productId in the path of getProduct (TL, 2026-10-19; getProductPrice gone: architect, 2026-10-20) |`; `price-list/spec.md` lines 22 (scope), 46 (`Source parts owned`), 66 (BR-14), 67 (BR-15), 90 (`Callers`, 1.1.0), 96 (INV-DATA-001), 99 (AR-3); no `PriceListPrices`. Not quite as expected: `product/spec.md` still names `getProductPrice` once, in the approved attribution of its AR-3 line ("`getProductPrice` gone"), a trace, no rule nor contract on it. `product` loses its INV-DATA-001 line (architect); `Amount` of `area.md` kept as written, "a price" an ordinary word there (architect)
 
 ## Task 3 — The code of `getProductPrice` moves to `price-list`
 
@@ -46,7 +46,7 @@ Carry out the move of `getProductPrice` from `product` to `price-list`, validate
 - Verification: `./mvnw -q clean test`
 - Expected: exit 0, no test failure; `grep -rn "pricelist" src/main/java/com/commerce/product` prints nothing
 - Decisions that bind it: 2026-10-20 · the product check goes, no integration ([architect]); a `priceListId` or `productId` not a UUID: 404 `PRICE_NOT_FOUND`; only `at` is a 400 content check, before the identifiers (BR-15); `PriceListPrices`, its implementation and its `ArchitectureTest` exception go; no period with both paths ([architect]); waits for Task 2
-- Done 2026-10-20 · uncommitted. Output: `exit=0`; surefire, 19 suites, none with an error or a failure; `com.commerce.pricelist.GetProductPriceTest` tests="8" errors="0" failures="0"; `com.commerce.ArchitectureTest` tests="4" errors="0" failures="0"; `grep -rn "pricelist" src/main/java/com/commerce/product` prints nothing. As expected. The ERROR lines of the log are the tests that make the store fail on purpose. `Price.appliesOn` cites Applies in `price-list/spec.md`; `PriceListController.toPrice` is shared by `setPrice` and `getProductPrice`
+- Done 2026-10-20 · 94b536f. Output: `exit=0`; surefire, 19 suites, none with an error or a failure; `com.commerce.pricelist.GetProductPriceTest` tests="8" errors="0" failures="0"; `com.commerce.ArchitectureTest` tests="4" errors="0" failures="0"; `grep -rn "pricelist" src/main/java/com/commerce/product` prints nothing. As expected. The ERROR lines of the log are the tests that make the store fail on purpose. `Price.appliesOn` cites Applies in `price-list/spec.md`; `PriceListController.toPrice` is shared by `setPrice` and `getProductPrice`
 
 ## Task 4 — Prove it was a move
 
@@ -54,7 +54,7 @@ Carry out the move of `getProductPrice` from `product` to `price-list`, validate
 - Verification: `git diff --stat 154ac52 -- src`
 - Expected: only files of `src/main/java/com/commerce/product/`, `src/main/java/com/commerce/pricelist/`, their tests and `src/test/java/com/commerce/ArchitectureTest.java`; no other caller changed
 - Decisions that bind it: none
-- Done 2026-10-20 · uncommitted. Output: 19 files, 73 insertions, 433 deletions, all under `src/main/java/com/commerce/pricelist/`, `src/main/java/com/commerce/product/`, `src/test/java/com/commerce/pricelist/`, `src/test/java/com/commerce/product/` and `src/test/java/com/commerce/ArchitectureTest.java`; `git status` adds three untracked files, `pricelist/application/GetProductPriceUseCase.java`, `pricelist/application/PriceNotFound.java`, `src/test/java/com/commerce/pricelist/GetProductPriceTest.java`. As expected: no other caller changed
+- Done 2026-10-20 · 94b536f. Output: 19 files, 73 insertions, 433 deletions, all under `src/main/java/com/commerce/pricelist/`, `src/main/java/com/commerce/product/`, `src/test/java/com/commerce/pricelist/`, `src/test/java/com/commerce/product/` and `src/test/java/com/commerce/ArchitectureTest.java`; `git status` adds three untracked files, `pricelist/application/GetProductPriceUseCase.java`, `pricelist/application/PriceNotFound.java`, `src/test/java/com/commerce/pricelist/GetProductPriceTest.java`. As expected: no other caller changed
 
 ## Task 5 — Afterwards: C4 model, budget
 
@@ -62,7 +62,7 @@ Carry out the move of `getProductPrice` from `product` to `price-list`, validate
 - Verification: `grep -n "product -> price-list" docs/architecture/model.yml; ls docs/budget/`
 - Expected: no relation printed; a budget record dated 2026-10-20 present
 - Decisions that bind it: 2026-10-20 · no integration after the move ([architect])
-- Done 2026-10-20 · uncommitted. Output: `grep exit=1` (no relation); `2026-10-19.md 2026-10-20.md`. As expected. `c4-drawio.mjs --check`: "12 elements, 12 relations, 7 views, no error"; the views regenerated, seven pages. `budget.mjs --check`: exit 0, `product` 5 478 (17 %), `price-list` 6 608 (21 %), none over 32 000; the record of the day names nobody: who held it, the three observed signs and a decision are the people's
+- Done 2026-10-20 · 94b536f. Output: `grep exit=1` (no relation); `2026-10-19.md 2026-10-20.md`. As expected. `c4-drawio.mjs --check`: "12 elements, 12 relations, 7 views, no error"; the views regenerated, seven pages. `budget.mjs --check`: exit 0, `product` 5 478 (17 %), `price-list` 6 608 (21 %), none over 32 000; the record of the day names nobody: who held it, the three observed signs and a decision are the people's
 
 ## Task 6 — Close: gate, levels, README
 
