@@ -962,7 +962,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:31ab01155673316fdfcfd9a8be5944ce1870d24eb24a86ba95bf6b4c208d052a
+  content_hash: sha256:f981524f4344cb13ee29c3c8c8a666eb117a282259523e31aba391200c646e43
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-api-contract-customer.instructions.md
@@ -971,7 +971,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:0f00485e8d8613e481f1bd5ac0921b31f6c2e881fea8084188310bd2b50e13a7
+  content_hash: sha256:03d27b4b9e593db1f197c24afc1f7d476f09c7e5da59b702045e3d2e09e02d13
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-api-contract.instructions.md
@@ -980,7 +980,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e7481b707bb4951beb2cd2d3b005cba573a1b16b430e43d5b8abc612c2279990
+  content_hash: sha256:37f958d6e6c743bdde52930caaee5f318ab866cfd3a53740c635a155e372285d
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-architecture-invoice.instructions.md
@@ -989,7 +989,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e2d3767480d1c50d16677cdc17a70ef5ed33ef599618e11eaba880af5eeda5ac
+  content_hash: sha256:802a8d9110318f44f6f4d7d137c9caa66ec5cc3c91d257872c500d544eb62710
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-architecture.instructions.md
@@ -998,7 +998,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:ed049b361fd0e0f6c26e396aeb7cdf0c2207a0c4b49fa35b9b216729826dd0c5
+  content_hash: sha256:5f72e84389948c197833a84da8a996a0473aa644d7055ca7ceb770f268fbf559
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-configuration.instructions.md
@@ -1007,7 +1007,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:701f250b1a111dcfac4c0433e887a266f1118cddbf037cf0ed8f987092cdbf9a
+  content_hash: sha256:8df6101e92f3ffee1b502a030fefe7986947580318b91d29a5cb1a25a4c1d0a6
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-database.instructions.md
@@ -1016,7 +1016,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:baa6b5c051a7178682d51785fba95f4af91f2e2f0cbd3c0b32c8a868c66d26c3
+  content_hash: sha256:3ae65d198954e7a419d620b2126bcb3c6eedab32297aaa8c84916c1fca699b54
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-security-invoice.instructions.md
@@ -1025,7 +1025,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:9a6a745daad7525132fa9e6d3ec83ccfb499c255b00f45874340c347a2d65133
+  content_hash: sha256:f4726c73a9a1c50b253be693526e339d6646737f0bbcfd52283edece8255d7f4
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-security.instructions.md
@@ -1034,7 +1034,16 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:3427c5f20a626dd8476dbcdb43584b7ab3b6e260675a3ecd279d08eb0117665b
+  content_hash: sha256:bb62c1865f1599746df23959d38d857d988aa86dedf3fb2727f47b4bfff35fd5
+- kind: project-relative
+  target: copilot
+  value: .github/instructions/backend-testing-payment.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:bb83188a9857a3840d880d7957b6cce6c0da7795d0ac3141d9ffadd9bca3bac5
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-testing.instructions.md
@@ -1043,7 +1052,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:c1aaf02a22ef6808d73617ac80d5fdf182d9e19c607ebd537891fc638c99501b
+  content_hash: sha256:39dc69b82a3440d9206537e9b83ed18ee18aed166e5625c75f54229007c6351c
 - kind: project-relative
   target: copilot
   value: .github/instructions/partition.instructions.md
@@ -1063,15 +1072,17 @@ local_deployed_files:
 - .github/instructions/backend-database.instructions.md
 - .github/instructions/backend-security-invoice.instructions.md
 - .github/instructions/backend-security.instructions.md
+- .github/instructions/backend-testing-payment.instructions.md
 - .github/instructions/backend-testing.instructions.md
 local_deployed_file_hashes:
-  .github/instructions/backend-api-contract-catalog.instructions.md: sha256:31ab01155673316fdfcfd9a8be5944ce1870d24eb24a86ba95bf6b4c208d052a
-  .github/instructions/backend-api-contract-customer.instructions.md: sha256:0f00485e8d8613e481f1bd5ac0921b31f6c2e881fea8084188310bd2b50e13a7
-  .github/instructions/backend-api-contract.instructions.md: sha256:e7481b707bb4951beb2cd2d3b005cba573a1b16b430e43d5b8abc612c2279990
-  .github/instructions/backend-architecture-invoice.instructions.md: sha256:e2d3767480d1c50d16677cdc17a70ef5ed33ef599618e11eaba880af5eeda5ac
-  .github/instructions/backend-architecture.instructions.md: sha256:ed049b361fd0e0f6c26e396aeb7cdf0c2207a0c4b49fa35b9b216729826dd0c5
-  .github/instructions/backend-configuration.instructions.md: sha256:701f250b1a111dcfac4c0433e887a266f1118cddbf037cf0ed8f987092cdbf9a
-  .github/instructions/backend-database.instructions.md: sha256:baa6b5c051a7178682d51785fba95f4af91f2e2f0cbd3c0b32c8a868c66d26c3
-  .github/instructions/backend-security-invoice.instructions.md: sha256:9a6a745daad7525132fa9e6d3ec83ccfb499c255b00f45874340c347a2d65133
-  .github/instructions/backend-security.instructions.md: sha256:3427c5f20a626dd8476dbcdb43584b7ab3b6e260675a3ecd279d08eb0117665b
-  .github/instructions/backend-testing.instructions.md: sha256:c1aaf02a22ef6808d73617ac80d5fdf182d9e19c607ebd537891fc638c99501b
+  .github/instructions/backend-api-contract-catalog.instructions.md: sha256:f981524f4344cb13ee29c3c8c8a666eb117a282259523e31aba391200c646e43
+  .github/instructions/backend-api-contract-customer.instructions.md: sha256:03d27b4b9e593db1f197c24afc1f7d476f09c7e5da59b702045e3d2e09e02d13
+  .github/instructions/backend-api-contract.instructions.md: sha256:37f958d6e6c743bdde52930caaee5f318ab866cfd3a53740c635a155e372285d
+  .github/instructions/backend-architecture-invoice.instructions.md: sha256:802a8d9110318f44f6f4d7d137c9caa66ec5cc3c91d257872c500d544eb62710
+  .github/instructions/backend-architecture.instructions.md: sha256:5f72e84389948c197833a84da8a996a0473aa644d7055ca7ceb770f268fbf559
+  .github/instructions/backend-configuration.instructions.md: sha256:8df6101e92f3ffee1b502a030fefe7986947580318b91d29a5cb1a25a4c1d0a6
+  .github/instructions/backend-database.instructions.md: sha256:3ae65d198954e7a419d620b2126bcb3c6eedab32297aaa8c84916c1fca699b54
+  .github/instructions/backend-security-invoice.instructions.md: sha256:f4726c73a9a1c50b253be693526e339d6646737f0bbcfd52283edece8255d7f4
+  .github/instructions/backend-security.instructions.md: sha256:bb62c1865f1599746df23959d38d857d988aa86dedf3fb2727f47b4bfff35fd5
+  .github/instructions/backend-testing-payment.instructions.md: sha256:bb83188a9857a3840d880d7957b6cce6c0da7795d0ac3141d9ffadd9bca3bac5
+  .github/instructions/backend-testing.instructions.md: sha256:39dc69b82a3440d9206537e9b83ed18ee18aed166e5625c75f54229007c6351c
