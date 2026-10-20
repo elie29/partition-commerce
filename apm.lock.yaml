@@ -962,7 +962,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:b34f418c199256611e8807c3f4e6819ad0372a1fb9ba13c9fea88d96d500a5e0
+  content_hash: sha256:31ab01155673316fdfcfd9a8be5944ce1870d24eb24a86ba95bf6b4c208d052a
 - kind: project-relative
   target: copilot
   value: .github/instructions/backend-api-contract.instructions.md
@@ -1055,7 +1055,7 @@ local_deployed_files:
 - .github/instructions/backend-security.instructions.md
 - .github/instructions/backend-testing.instructions.md
 local_deployed_file_hashes:
-  .github/instructions/backend-api-contract-catalog.instructions.md: sha256:b34f418c199256611e8807c3f4e6819ad0372a1fb9ba13c9fea88d96d500a5e0
+  .github/instructions/backend-api-contract-catalog.instructions.md: sha256:31ab01155673316fdfcfd9a8be5944ce1870d24eb24a86ba95bf6b4c208d052a
   .github/instructions/backend-api-contract.instructions.md: sha256:e7481b707bb4951beb2cd2d3b005cba573a1b16b430e43d5b8abc612c2279990
   .github/instructions/backend-architecture-invoice.instructions.md: sha256:e2d3767480d1c50d16677cdc17a70ef5ed33ef599618e11eaba880af5eeda5ac
   .github/instructions/backend-architecture.instructions.md: sha256:ed049b361fd0e0f6c26e396aeb7cdf0c2207a0c4b49fa35b9b216729826dd0c5
