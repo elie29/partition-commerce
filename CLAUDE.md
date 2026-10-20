@@ -1,6 +1,6 @@
 # partition-commerce
 
-Spring Boot service that sells products from price lists and bills them.
+Two Spring Boot services that sell products from price lists and bill them.
 
 ## Rules
 
