@@ -10,6 +10,7 @@ Spring Boot services that sell products from price lists and bill them: two appl
 
 - `./mvnw clean install`, from the root, builds both modules, `commerce-app` and `payment-app`, and runs every test.
 - The HTTP interfaces are generated from the contracts of `docs/contracts/` at each build, under `<module>/target/generated-sources/openapi`: `commerce-app` from `billing.openapi.json` (tag `Invoice`), `catalog.openapi.json` and `billing-internal.openapi.json` (the side it serves); `payment-app` from `billing.openapi.json` (tags `Payment` and `Refund`) and `billing-internal.openapi.json` (its client of `commerce-app`).
+- GitHub Actions runs `./mvnw clean verify` on every push to `claude` and on every pull request (`.github/workflows/build.yml`).
 
 ## Run
 
