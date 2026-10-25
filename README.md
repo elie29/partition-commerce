@@ -5,12 +5,14 @@ Spring Boot services that sell products from price lists and bill them: two appl
 ## Prerequisites
 
 - Java 21
+- Bash, `curl`, `jq` and `uuidgen`, for `scripts/e2e.sh` only
 
 ## Build
 
 - `./mvnw clean install`, from the root, builds both modules, `commerce-app` and `payment-app`, and runs every test.
 - The HTTP interfaces are generated from the contracts of `docs/contracts/` at each build, under `<module>/target/generated-sources/openapi`: `commerce-app` from `billing.openapi.json` (tag `Invoice`), `catalog.openapi.json` and `billing-internal.openapi.json` (the side it serves); `payment-app` from `billing.openapi.json` (tags `Payment` and `Refund`) and `billing-internal.openapi.json` (its client of `commerce-app`).
-- GitHub Actions runs `./mvnw clean verify` on every push to `copilot` and on every pull request (`.github/workflows/build.yml`).
+- `scripts/e2e.sh`, once both jars are built, starts the two applications on ports `8080` and `8081` (`COMMERCE_PORT` and `PAYMENT_PORT` change them), runs the pay and the refund through them, `payment-app` calling the real `commerce-app`, and exits non-zero when an answer differs.
+- GitHub Actions runs `./mvnw clean verify`, then `scripts/e2e.sh`, on every push to `copilot` and on every pull request (`.github/workflows/build.yml`).
 
 ## Run
 
